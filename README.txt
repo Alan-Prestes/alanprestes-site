@@ -1,1 +1,1 @@
-AMP v1.4 — atualização de conteúdo acadêmico, links oficiais e SEO. Preserve assets/ e en/ no upload. CNAME mantém o domínio existente.
+AMP v1.5 — GA4 e privacidade. Publique todos os arquivos. Analytics somente em HTTPS após consentimento. Revise o contato e a política de privacidade antes da publicação. Configure no GA4 dimensões personalizadas de evento link_name e site_language; teste application_click e academic_link_click.
